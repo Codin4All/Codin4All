@@ -35,16 +35,16 @@ I'm currently focused on improving my Flutter development skills while
 exploring REST APIs, Postman, Firebase, databases and the fundamentals of
 Backend Development.
 
-### 💡 What I Do
+### What I Do
 
-- 📱 Build mobile applications using **Flutter & Dart**
-- 🔥 Work with **Firebase**
-- 🌐 Integrate **REST APIs**
-- 🧪 Test APIs using **Postman**
-- 🗄️ Work with **MySQL**
-- 🔧 Use **Git & GitHub** for version control
-- 🧩 Learn the fundamentals of **Backend Development**
-- 🧠 Practice programming and problem solving with **C++**
+ Build mobile applications using **Flutter & Dart**
+ Work with **Firebase**
+ Integrate **REST APIs**
+ Test APIs using **Postman**
+ Work with **MySQL**
+ Use **Git & GitHub** for version control
+ Learn the fundamentals of **Backend Development**
+ Practice programming and problem solving with **C++**
 
 ---
 
